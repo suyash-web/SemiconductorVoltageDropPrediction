@@ -1,4 +1,4 @@
-# ML for Static IR-drop (Problem D)
+# ML for Static IR-drop
 
 Contents
 - `best_checkpoint.pth` (trained model checkpoint)
