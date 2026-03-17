@@ -1,4 +1,4 @@
-# Submission README — ML for Static IR-drop (Problem D)
+# ML for Static IR-drop (Problem D)
 
 Contents
 - `best_checkpoint.pth` (trained model checkpoint)
@@ -59,6 +59,3 @@ Included Files
 - `outputs/stats.npz`
 - `scripts/infer.py`, `scripts/evaluate.py`, `scripts/inspect_preds.py`, `scripts/batch_infer.py`
 - `outputs_small/report/metrics.txt`, `outputs_small/report/inspect_map00.txt` (performance summaries)
-
-Contact
-For questions about reproducing the experiments or clarifications: swaphubworkforce@asu.edu
